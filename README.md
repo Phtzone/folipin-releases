@@ -4,13 +4,13 @@
 
 <h1 align="center">Folipin</h1>
 <p align="center"><strong>Lưu lại. Ghim cạnh. Dùng tiếp.</strong></p>
-<p align="center">Ứng dụng quản lý clipboard cho Windows, hỗ trợ lưu trữ, tìm kiếm và tái sử dụng nội dung.</p>
+<p align="center">Ứng dụng quản lý clipboard cho Windows, hỗ trợ lưu trữ, tìm kiếm, xem trước và tái sử dụng nội dung nhanh chóng.</p>
 
 <p align="center">
-  <a href="https://github.com/Phtzone/folipin-releases/releases/latest/download/Folipin_0.1.1_x64-setup.exe"><img src="https://img.shields.io/badge/T%E1%BA%A3i_Folipin-0.1.1-0F766E?style=for-the-badge&amp;logo=windows&amp;logoColor=white" alt="Tải Folipin 0.1.1 cho Windows"></a>
+  <a href="https://github.com/Phtzone/folipin-releases/releases/latest/download/Folipin_0.1.8_x64-setup.exe"><img src="https://img.shields.io/badge/T%E1%BA%A3i_Folipin-0.1.8-0F766E?style=for-the-badge&amp;logo=windows&amp;logoColor=white" alt="Tải Folipin 0.1.8 cho Windows"></a>
 </p>
 <p align="center">
-  Windows 10/11 · x64 · Lịch sử lưu trên máy<br>
+  Windows 10/11 · x64 · Lịch sử lưu cục bộ trên máy<br>
   <a href="https://github.com/Phtzone/folipin-releases/releases">Lịch sử cập nhật</a> ·
   <a href="https://github.com/Phtzone/folipin-releases/issues/new">Báo lỗi &amp; góp ý</a>
 </p>
@@ -19,9 +19,9 @@
 
 ## Giới thiệu
 
-Folipin lưu lịch sử nội dung đã sao chép, giúp bạn tìm kiếm, xem trước và sử dụng lại trong quá trình làm việc. Ứng dụng hỗ trợ văn bản, hình ảnh, nội dung có định dạng và tham chiếu tệp, cùng khả năng ghim các mục thường dùng để truy cập nhanh.
+Folipin ghi lại lịch sử các nội dung bạn đã sao chép trên Windows, giúp tìm lại, xem trước và tái sử dụng ngay trong luồng làm việc. Ứng dụng hỗ trợ văn bản thuần, văn bản có định dạng (HTML, RTF, công thức toán), hình ảnh, mã màu, liên kết và tham chiếu tệp/thư mục, cùng khu vực ghim riêng cho các mục thường dùng.
 
-Mở bảng clipboard bằng phím tắt **Ctrl + Shift + V** hoặc từ mép trái màn hình. Lịch sử được lưu cục bộ trên máy tính.
+Mở bảng clipboard mọi lúc bằng phím tắt **Ctrl + Shift + V** hoặc đưa chuột vào mép trái màn hình. Toàn bộ lịch sử được lưu cục bộ trên máy tính.
 
 <table>
   <tr>
@@ -32,21 +32,23 @@ Mở bảng clipboard bằng phím tắt **Ctrl + Shift + V** hoặc từ mép t
 
 <sub>Các ảnh giao diện sử dụng dữ liệu mẫu để minh họa chức năng.</sub>
 
-## Tính năng
+## Tính năng nổi bật
 
-### Lịch sử clipboard và mục đã ghim
+### Lịch sử clipboard gọn gàng và mục đã ghim
 
-Theo dõi các nội dung đã sao chép trong một giao diện thống nhất. Những mục được ghim hiển thị ở đầu bảng và có thể được đặt tên, sắp xếp để thuận tiện cho việc sử dụng thường xuyên.
+Theo dõi mọi nội dung đã sao chép trong bố cục thẻ gọn gàng, phân nhóm theo thời gian. Mỗi thẻ hiển thị ứng dụng nguồn (Chrome, VS Code, Explorer…), nhãn định dạng (`HTML`, `RTF`, `Math`), nổi bật tên miền URL, ô xem trước mã màu (`#HEX`, `rgb`, `hsl`) và thanh nút hành động khi di chuột.
 
-Khi mở lại bảng clipboard, Folipin hiển thị bộ lọc **Tất cả** và đưa danh sách về đầu lịch sử.
+Các mục quan trọng có thể ghim lên đầu bảng, đặt tên gợi nhớ, sắp xếp thứ tự và lọc riêng chỉ với một cú nhấp. Menu chuột phải (hoặc **Shift + F10**) cung cấp đầy đủ thao tác theo ngữ cảnh: dán, dán văn bản thuần, sao chép, sao chép dạng Markdown, xem trước, mở liên kết, lưu ảnh thành tệp, ghim lên màn hình, loại trừ ứng dụng nguồn và xóa.
 
-### Tìm kiếm và bộ lọc
+### Tìm kiếm, bộ lọc và dán nhanh
 
-Tìm kiếm nội dung và tên tệp bằng từ khóa, kết hợp với các bộ lọc **Tất cả · Văn bản · Hình ảnh · Tệp**. Danh sách kết quả hỗ trợ điều hướng bằng bàn phím.
+Tìm kiếm nội dung và tên tệp bằng từ khóa (hỗ trợ tiếng Việt có dấu và không dấu) với phần khớp được tô sáng trực tiếp, kết hợp các bộ lọc **Tất cả · Văn bản · Hình ảnh · Tệp** và nút lọc nhanh mục đã ghim.
 
-### Quản lý nhóm tệp
+Hỗ trợ điều hướng hoàn toàn bằng bàn phím, dán nhanh bằng **Alt + 1..9** (nhấn giữ **Alt** để hiện số thứ tự trên từng mục) và dán văn bản thuần bằng **Shift + Enter**.
 
-Các tệp trong cùng lần sao chép được hiển thị thành nhóm, kèm tên, loại và dung lượng. Bạn có thể mở thư mục chứa tệp hoặc kéo nội dung sang các ứng dụng hỗ trợ.
+### Quản lý tệp và nhóm tệp
+
+Các tệp trong cùng lần sao chép được hiển thị thành nhóm kèm tên, loại và dung lượng. Bạn có thể mở tệp, hiển thị đúng tệp trong Explorer, sao chép đường dẫn hoặc kéo thả trực tiếp sang các ứng dụng hỗ trợ. Với nhóm nhiều tệp, Folipin hỗ trợ mở danh sách chi tiết để chọn lẻ hoặc chọn nhiều tệp cần dùng.
 
 <table>
   <tr>
@@ -55,24 +57,31 @@ Các tệp trong cùng lần sao chép được hiển thị thành nhóm, kèm 
   </tr>
 </table>
 
-### Xem trước nội dung
+### Xem trước nội dung và ghim lên màn hình
 
-Xem trước văn bản, hình ảnh và các định dạng tài liệu được hỗ trợ, bao gồm PDF. Cửa sổ xem trước cho phép sao chép lại nội dung hoặc ghim lên màn hình để tham khảo khi làm việc.
+Xem trước văn bản, hình ảnh, nội dung HTML (với chế độ **Bản gốc an toàn** và **Markdown**), tệp văn bản và tài liệu **PDF** ngoại tuyến (chuyển trang, chọn văn bản, thu phóng, xoay trang).
+
+Cửa sổ xem trước cho phép sao chép lại nội dung gốc, sao chép dạng Markdown (với HTML), lưu ảnh thành tệp, kéo sang ứng dụng khác hoặc **ghim lên màn hình** để tham khảo song song khi làm việc.
 
 <p align="center"><img src="assets/screenshots/preview.png" alt="Cửa sổ xem trước văn bản trong Folipin với các nút sao chép, kéo, ghim và đóng" width="640"></p>
 
-### Tùy chỉnh ứng dụng
+### Tùy chỉnh linh hoạt
 
-Thiết lập phím tắt, mở bảng clipboard từ mép màn hình, khởi động cùng Windows và lựa chọn giao diện sáng hoặc tối. Các trang **Quyền riêng tư**, **Lưu trữ** và **Thông tin phiên bản** cung cấp các tùy chọn quản lý dữ liệu và cập nhật ứng dụng.
+Trong cửa sổ **Cài đặt**, bạn có thể tùy chỉnh:
+
+- **Chung:** Phím tắt mở bảng, mở từ mép trái màn hình, khởi động cùng Windows, chủ đề theo hệ thống Windows / Sáng / Tối, hành vi nhấp một lần trên thẻ (*Xem trước* hoặc *Dán ngay*) và mật độ danh sách (*Gọn* / *Thoải mái*).
+- **Quyền riêng tư:** Tạm dừng ghi lịch sử và quản lý danh sách ứng dụng được loại trừ.
+- **Lưu trữ:** Theo dõi dung lượng, đặt hạn mức lưu trữ, dọn lịch sử gần đây (1 giờ, 6 giờ, 24 giờ hoặc 7 ngày), xóa dữ liệu và xuất báo cáo hỗ trợ ẩn danh.
+- **Thông tin phiên bản:** Quản lý cập nhật tự động và kiểm tra phiên bản mới.
 
 <p align="center"><img src="assets/screenshots/settings.png" alt="Cài đặt Folipin: phím tắt, mở từ mép trái và khởi động cùng Windows" width="900"></p>
 
 ## Cài đặt và sử dụng
 
-1. [Tải bộ cài mới nhất](https://github.com/Phtzone/folipin-releases/releases/latest/download/Folipin_0.1.1_x64-setup.exe) và chạy tệp `.exe`.
+1. [Tải bộ cài mới nhất](https://github.com/Phtzone/folipin-releases/releases/latest/download/Folipin_0.1.8_x64-setup.exe) và chạy tệp `.exe`.
 2. Mở Folipin và sao chép văn bản, hình ảnh hoặc tệp từ các ứng dụng đang sử dụng.
 3. Nhấn **Ctrl + Shift + V**, hoặc đưa con trỏ tới vùng giữa mép trái màn hình nếu tính năng này đang bật.
-4. Chọn nội dung để xem trước; nhấn **Enter** hoặc nhấp đúp để dán vào ứng dụng đang làm việc.
+4. Nhấp chọn để xem trước (hoặc dán ngay nếu đã cấu hình); nhấn **Enter** hoặc nhấp đúp để dán vào ứng dụng đang làm việc.
 
 Folipin hoạt động trong khay hệ thống cạnh đồng hồ Windows. Sau khi cài đặt, tệp chương trình có tên **Folipin.exe**.
 
@@ -87,28 +96,31 @@ Bộ cài có tên dạng `Folipin_<phiên-bản>_x64-setup.exe`. Các tệp `.s
 | **Ctrl + Shift + V** | Mở bảng clipboard; có thể đổi trong Cài đặt |
 | **↑ / ↓** | Di chuyển giữa các mục |
 | **Enter** | Dán mục đang chọn |
+| **Shift + Enter** | Dán văn bản thuần |
+| **Alt + 1..9** | Dán nhanh theo số thứ tự (giữ **Alt** để hiện số) |
 | **Space** | Xem trước mục đang chọn |
 | **Ctrl + P** | Ghim hoặc bỏ ghim mục đang chọn |
+| **Shift + F10** | Mở menu thao tác theo ngữ cảnh (tương đương chuột phải) |
 | **/** | Chuyển tới ô tìm kiếm |
 | **Esc** | Quay lại hoặc đóng theo ngữ cảnh |
 
 ## Dữ liệu và quyền riêng tư
 
-Lịch sử clipboard được lưu cục bộ trên máy tính. Bạn có thể tạm dừng ghi lịch sử bằng nút điều khiển ở đầu bảng, cấu hình các ứng dụng được loại trừ trong **Cài đặt → Quyền riêng tư**, và quản lý dữ liệu trong **Cài đặt → Lưu trữ**.
+Lịch sử clipboard được lưu cục bộ trên máy tính; hình ảnh và nội dung nhạy cảm được bảo vệ bằng cơ chế mã hóa theo tài khoản Windows (DPAPI). Bạn có thể tạm dừng ghi lịch sử ngay trên bảng clipboard, loại trừ các ứng dụng nhạy cảm trong **Cài đặt → Quyền riêng tư** (hoặc từ menu chuột phải trên thẻ), và dọn lịch sử theo khoảng thời gian hoặc toàn bộ trong **Cài đặt → Lưu trữ**.
 
-**Các mục tệp là tham chiếu đến tệp gốc.** Việc ghim không tạo bản sao lưu. Nếu tệp nguồn bị di chuyển hoặc xóa, Folipin có thể không truy cập hoặc sử dụng lại được tệp đó.
+**Các mục tệp là tham chiếu đến tệp gốc.** Việc ghim hoặc xóa khỏi lịch sử không sao lưu hay xóa tệp gốc. Nếu tệp nguồn bị di chuyển hoặc xóa, Folipin có thể không truy cập hoặc sử dụng lại được tệp đó.
 
 ## Cập nhật Folipin
 
-Mở **Cài đặt → Thông tin phiên bản → Kiểm tra cập nhật** để kiểm tra phiên bản mới và xem nội dung thay đổi. Bạn chủ động lựa chọn thời điểm tải và cài đặt.
+Folipin tự động kiểm tra và tải bản cập nhật trong nền (có thể tắt tự tải trong **Cài đặt → Thông tin phiên bản** nếu muốn tải thủ công). Khi có bản mới sẵn sàng, biểu tượng cập nhật sẽ xuất hiện cạnh tên Folipin trên bảng clipboard.
 
-Gói cập nhật được xác minh chữ ký trước khi cài. Folipin sẽ đóng để trình cài đặt thực hiện nâng cấp.
+Gói cập nhật được xác minh chữ ký trước khi cài đặt, áp dụng tự động ở lần mở ứng dụng tiếp theo hoặc ngay khi bạn bấm **Khởi động lại để cập nhật** trong Cài đặt. Quá trình nâng cấp giữ nguyên lịch sử clipboard và các thiết lập hiện có.
 
-Bạn cũng có thể tải bộ cài từ [GitHub Releases](https://github.com/Phtzone/folipin-releases/releases/latest).
+Bạn cũng có thể tải bộ cài trực tiếp từ [GitHub Releases](https://github.com/Phtzone/folipin-releases/releases/latest).
 
 ## Hỗ trợ và đóng góp ý kiến
 
-Để báo lỗi hoặc đề xuất tính năng, vui lòng [tạo issue](https://github.com/Phtzone/folipin-releases/issues/new). Với báo cáo lỗi, hãy cung cấp phiên bản Folipin, phiên bản Windows, các bước tái hiện, kết quả thực tế và kết quả mong đợi. Có thể đính kèm ảnh chụp hoặc video để minh họa.
+Để báo lỗi hoặc đề xuất tính năng, vui lòng [tạo issue](https://github.com/Phtzone/folipin-releases/issues/new). Với báo cáo lỗi, hãy cung cấp phiên bản Folipin, phiên bản Windows, các bước tái hiện, kết quả thực tế và kết quả mong đợi. Có thể đính kèm ảnh chụp, video hoặc tệp báo cáo hỗ trợ xuất từ **Cài đặt → Lưu trữ**.
 
 **Issues là công khai:** hãy che thông tin cá nhân và nội dung clipboard nhạy cảm trước khi gửi.
 
